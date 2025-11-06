@@ -138,10 +138,3 @@ factor:
 void yyerror(const char *s) {
     fprintf(stderr, "Error: %s\n", s);
 }
-
-/* 主函数 */
-int main() {
-    printf("Simple Calculator (type '.help' for help)\n");
-    printf("> "); 
-    return yyparse();
-}
