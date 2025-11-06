@@ -18,8 +18,12 @@ lex.yy.c: calc.l
 	$(CC) $(CFLAGS) -c $<
 
 .PHONY: clean test
-clean: 
-	rm -f *.tab.h *.tab.c lex.yy.c *.exe
 
-test: calc
+clean: 
+	rm -f calc.tab.h calc.tab.c lex.yy.c calc calc.exe *.o
+
+run: calc
 	./calc
+
+test: calc tests.txt
+	./calc tests.txt
